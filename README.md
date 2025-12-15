@@ -1,5 +1,3 @@
-**DISCLAIMER:** This is not an official Google product.
-
 # OpenHTF
 The open-source hardware testing framework.
 
